@@ -8,7 +8,7 @@ This repository contains a partial release of the FADS implementation. The manus
 - `fads/normalization.py`: window-wise reversible normalization used by DVMD.
 - `fads/selection.py`: spectral overlap, neighboring-window quality scores, progressive sample selection, and linear mixup with a shared coefficient for inputs and targets.
 
-The repository does not yet include training or evaluation entry points, dataset loaders, forecasting baselines, experiment scripts, datasets, pretrained weights, or reproduction results. The present code is therefore a core source release, not a stand-alone reproduction package.
+The repository does not yet include training or evaluation entry points, dataset loaders, forecasting baselines, experiment scripts, datasets, pretrained weights, or reproduction results. The present code is therefore a core source release, not a stand-alone reproduction package. The complete version will be released once the work is accepted.
 
 ## Core methods
 
